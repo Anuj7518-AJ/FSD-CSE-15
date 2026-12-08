@@ -3,7 +3,7 @@ const EventEmitter = require("events");
  
 const customEvent = new EventEmitter();
      
-customEvent.on("greet", (name) => console.log(`Hello, ${name}!`));
+customEvent.on("greet", (name) => console.log(`Hello , ${name}!`));
 customEvent.on("exit", () => console.log("Exit event triggered."));
 customEvent.emit("greet", "Student");
 customEvent.emit("exit");
